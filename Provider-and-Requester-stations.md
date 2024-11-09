@@ -42,7 +42,13 @@ After placing it on the `Platform`, I'll place the `Requester Solids` station it
 
 ![image](https://github.com/user-attachments/assets/a2cca878-e00d-4885-bfdc-f3a95e082ca6)
 
-Each of the cargo wagons in the screenshot has 4 chests next to it, so I'll set `Chests per wagon` to 4. If I had placed the buffer on both sides of he station, it would be 8, and possibly some other number if you chose a different buffer.
+Each of the cargo wagons in the screenshot has 4 chests next to it, so I'll set `Chests per wagon` to 4. If I had placed the buffer on both sides of the station, it would be 8, and possibly some other number if you chose a different buffer.
+
+And here's a fluid requester for comparison:
+
+![image](https://github.com/user-attachments/assets/a09c2415-952f-4420-9b64-9ce357da28de)
+
+Here I set the storage tanks per wagon to 8, since each wagon is connected to 8 storage tanks
 
 # What do all the circuits do?
 
