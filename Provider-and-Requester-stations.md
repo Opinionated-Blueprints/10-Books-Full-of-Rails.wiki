@@ -4,7 +4,7 @@ When placing a provider station, you are presented with the following popup:
 ![image](https://github.com/user-attachments/assets/d3bfb312-a3e3-4ed8-bbd4-d017614c35d2)
 
 Do not treat this as having any sort of default values. Factorio doesn't allow for that properly.
-We went over groups earlier.
+For an explanation of groups, go [here](https://github.com/Opinionated-Blueprints/10-Books-Full-of-Rails/wiki/Groups).
 Set `item` to the item the station will provide to the network.
 If you're not building a stacker, leave the train limit at 1. If you are, add the number of stacker spots dedicated to this station to the train limit.
 Set `Cargo Wagons` to the number of cargo wagons the trains this station will service have.
