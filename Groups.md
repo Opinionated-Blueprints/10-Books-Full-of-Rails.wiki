@@ -1,5 +1,3 @@
-# Groups
-
 Groups are used to separate train configurations.
 A train assigned to a given group denoted by an icon you choose when placing one, will only move between stations within the same group.
 SImilarly, when placing stations, you choose a group for it and only trains in the same group will go to it.
