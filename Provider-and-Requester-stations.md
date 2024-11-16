@@ -57,7 +57,7 @@ If you're into the factorio quality system, you may have thought of transporting
 
 https://github.com/user-attachments/assets/10637a6c-0557-41d8-8419-f7956b758b5f
 
-This isn't limited to just quality of course. If you have a subfactory producing a bunch of different outputs or byproducts or items rotting in buffers or even the train itself, this system will handle all of it with 0 extra work besides ensuring you have all the requester stations to actually output it.
+This isn't limited to just quality of course. If you have a subfactory producing a bunch of different outputs or byproducts or items spoiling in buffers or even the train itself, this system will handle all of it with 0 extra work besides ensuring you have all the requester stations to actually output it.
 
 # What do all the circuits do?
 
