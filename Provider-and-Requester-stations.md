@@ -40,6 +40,7 @@ And now, lets set the parameters:
 ![image](https://github.com/user-attachments/assets/f6c9764a-dacf-4626-a527-7452efbc39ab)
 
 Each of the cargo wagons in the screenshot has 4 chests next to it, so I'll set `Buffer Chests per wagon` to 4. If I had placed the buffer on both sides of the station, it would be 8, and possibly some other number if you chose a different buffer.
+The stacker I'm using has 3 waiting bays for trains, but there's a significant stretch of rail on the U-Turn before the station that's long enough to house 2 additional 6-car trains, so I can actually store 5 trains there. Therefore station + stackers = 1+5 = 6. Note that if I had 2 different stations there, I would not be able to use this as a train waiting on that U-Turn could block another trying to enter a different station that freed up before the one the train on the U-Turn is trying to get to.
 I'm using the common quality steel chests and as such I will keep `Buffer Chest Slots` at 48. If you use higher-quality chests, you should increase this appropriately.
 
 And here's a fluid requester for comparison:
